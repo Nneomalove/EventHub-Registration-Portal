@@ -79,13 +79,6 @@ eventhub-registration-portal/
 └── README.md
 ```
 
-## GitHub
-Create an empty GitHub repository, then run from the project directory:
-```powershell
-git init
-git add .
-git commit -m "Build EventHub PHP event registration portal"
-git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/eventhub-registration-portal.git
 git push -u origin main
 ```
