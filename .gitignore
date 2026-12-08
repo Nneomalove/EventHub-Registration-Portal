@@ -1,0 +1,19 @@
+# Private database credentials
+config/database.local.php
+
+# Dependencies
+vendor/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
